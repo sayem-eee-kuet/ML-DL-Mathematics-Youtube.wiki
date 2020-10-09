@@ -5,4 +5,4 @@
 
 [Machine Learning](https://www.youtube.com/playlist?list=PLD0F06AA0D2E8FFBA)
 
-[Essential Mathematics for Machine Learning, IIT] (https://www.youtube.com/playlist?list=PLLy_2iUCG87D1CXFxE-SxCFZUiJzQ3IvE)
+[Essential Mathematics for Machine Learning IIT] (https://www.youtube.com/playlist?list=PLLy_2iUCG87D1CXFxE-SxCFZUiJzQ3IvE)
